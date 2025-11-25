@@ -1,0 +1,22 @@
+{
+  "name": "@standard-schema-poc/zod-v4",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly --outDir dist",
+    "dev": "vite build --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@standard-schema-poc/core": "workspace:*",
+    "zod": "^4.0.0-beta.2"
+  }
+}
